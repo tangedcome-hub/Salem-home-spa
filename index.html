@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SALEM HOME SPA — professional home-visit wellness and relaxation services for women in Salem.">
+<title>SALEM HOME SPA | Professional Home Wellness</title>
+<style>
+:root{--ink:#24342d;--muted:#64736a;--cream:#f7f4ed;--sand:#e7dfd0;--sage:#758875;--deep:#344b3e;--white:#fff;--gold:#b99a65}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#f7f4edee;backdrop-filter:blur(12px);border-bottom:1px solid #e5dfd3}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:800;letter-spacing:2px;font-size:19px}.brand span{display:block;font-size:9px;letter-spacing:3px;color:var(--sage);font-weight:600}
+.links{display:flex;gap:24px;font-size:13px;color:#506157}.menu{display:none;border:0;background:none;font-size:25px}
+.hero{padding:72px 0 64px;background:linear-gradient(105deg,#f7f4ed 0%,#f7f4ed 50%,#e7dfd0 50%,#e7dfd0 100%)}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:46px}.eyebrow{color:var(--sage);font-size:11px;letter-spacing:3px;font-weight:700;text-transform:uppercase}
+h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(42px,6vw,68px);line-height:1.04;margin:16px 0;color:var(--deep)}
+.lead{max-width:500px;color:var(--muted);font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{border:1px solid var(--deep);padding:13px 20px;border-radius:3px;font-size:12px;letter-spacing:1px;font-weight:700;cursor:pointer;display:inline-block}
+.btn.primary{background:var(--deep);color:white}.btn.secondary{background:transparent;color:var(--deep)}
+.hero-img{height:430px;border-radius:48% 48% 4px 4px;overflow:hidden;box-shadow:18px 18px 0 #d7cbb8}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.trust{display:flex;gap:24px;flex-wrap:wrap;margin-top:32px;color:#6c786f;font-size:11px;letter-spacing:.5px}
+section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font:500 38px Georgia,serif;margin:8px 0 12px;color:var(--deep)}.section-head p{color:var(--muted);margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:white;padding:28px;border:1px solid #ebe5da;min-height:220px}.service .num{color:var(--gold);font:italic 22px Georgia}.service h3{font:500 23px Georgia;margin:18px 0 8px}.service p{color:var(--muted);font-size:13px}.price{font-size:24px;color:var(--deep);font-weight:700;margin-top:20px}.price small{font-size:10px;color:var(--muted);font-weight:400}
+.process{background:var(--deep);color:white}.process .section-head h2,.process .section-head p{color:white}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.step{border-top:1px solid #819184;padding-top:18px}.step b{color:#d6c39d;font:italic 26px Georgia}.step h3{font:500 20px Georgia}.step p{font-size:13px;color:#d3ddd5}
+.booking{display:grid;grid-template-columns:.8fr 1.2fr;gap:46px;align-items:start}.booking-copy h2{font:500 40px Georgia;color:var(--deep);line-height:1.1}.booking-copy p{color:var(--muted)}.note{background:#eee8dc;padding:16px;border-left:3px solid var(--gold);font-size:12px;color:#58675d;margin-top:24px}
+form{background:white;padding:28px;border:1px solid #ebe5da;display:grid;grid-template-columns:1fr 1fr;gap:15px}label{display:block;font-size:11px;font-weight:700;letter-spacing:.7px;color:#536258;margin-bottom:6px}.field.full{grid-column:1/-1}input,select,textarea{width:100%;padding:13px;border:1px solid #deded6;border-radius:2px;background:#fcfbf8;font:14px Arial;color:var(--ink)}textarea{min-height:90px;resize:vertical}.form-foot{grid-column:1/-1;font-size:11px;color:var(--muted)}form button{grid-column:1/-1;width:100%}
+.faq{max-width:760px;margin:auto}.faq details{background:white;border-bottom:1px solid #e7e0d4;padding:18px 20px}.faq summary{font-weight:700;font-size:14px;cursor:pointer}.faq p{font-size:13px;color:var(--muted)}
+footer{background:#263a30;color:#e7eee8;padding:38px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#b9c6bc}
+.toast{display:none;margin-top:12px;padding:12px;background:#edf3ed;color:#294a35;font-size:13px}
+@media(max-width:760px){.links{display:none}.menu{display:block}.hero{background:var(--cream);padding:48px 0}.hero-grid,.booking{grid-template-columns:1fr}.hero-img{height:310px;order:-1}.services,.steps{grid-template-columns:1fr}.section-head h2{font-size:32px}section{padding:58px 0}form{grid-template-columns:1fr}.field.full,.form-foot,form button{grid-column:1}.booking-copy h2{font-size:34px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">SALEM HOME SPA<span>HOME VISIT WELLNESS</span></a><div class="links"><a href="#services">Services</a><a href="#process">How it works</a><a href="#booking">Book appointment</a><a href="#faq">FAQs</a></div><a class="menu" href="#booking" aria-label="Go to booking">☰</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">A calmer moment, at home</div><h1>Relaxation,<br>delivered to<br>your doorstep.</h1><p class="lead">Professional home-visit wellness services for women in Salem. Enjoy a comfortable, respectful and appointment-based experience in your own space.</p><div class="actions"><a class="btn primary" href="#booking">REQUEST A BOOKING</a><a class="btn secondary" href="#services">EXPLORE SERVICES</a></div><div class="trust"><span>✦ WOMEN CLIENTS ONLY</span><span>✦ APPOINTMENT BASED</span><span>✦ SALEM DISTRICT</span></div></div><div class="hero-img"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=85" alt="Calm spa wellness treatment room"></div></div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Our services</div><h2>Choose your moment of care</h2><p>Clear pricing, pre-booked appointments and professional service at home.</p></div><div class="services">
+<article class="service"><div class="num">01</div><h3>Head & Shoulder</h3><p>A relaxing session focused on the head, neck and shoulder area.</p><div class="price">₹799 <small>/ session</small></div></article>
+<article class="service"><div class="num">02</div><h3>Leg Relaxation</h3><p>A comfort-focused relaxation session for tired legs.</p><div class="price">₹899 <small>/ session</small></div></article>
+<article class="service"><div class="num">03</div><h3>Full Body Massage</h3><p>A planned full-body relaxation session delivered with professionalism and respect.</p><div class="price">₹1,999 <small>/ session</small></div></article>
+</div></div></section>
+<section class="process" id="process"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple & convenient</div><h2>How home booking works</h2><p>Every visit is arranged in advance with clear details.</p></div><div class="steps"><div class="step"><b>01</b><h3>Send a request</h3><p>Choose your service and preferred date and time through the booking form.</p></div><div class="step"><b>02</b><h3>Confirmation</h3><p>Our team contacts you to confirm service availability, location and appointment details.</p></div><div class="step"><b>03</b><h3>Home visit</h3><p>A professional male therapist visits after confirmation and follows the agreed service boundaries.</p></div></div></div></section>
+<section id="booking"><div class="wrap booking"><div class="booking-copy"><div class="eyebrow">Appointment request</div><h2>Make time for your wellbeing.</h2><p>Share your details below. Submitting this form creates a booking request on this demo page; the team will need to connect a booking inbox or WhatsApp Business number before accepting live requests.</p><div class="note"><b>Client policy</b><br>Services are intended for adult women (18+). Therapists are male professionals. Visits are strictly professional, non-sexual wellness services. Appointment confirmation and therapist identity details should be shared before the visit.</div></div>
+<form id="bookingForm">
+<div class="field"><label for="name">YOUR NAME *</label><input id="name" required placeholder="Full name"></div>
+<div class="field"><label for="phone">PHONE NUMBER *</label><input id="phone" required inputmode="tel" pattern="[0-9+() -]{8,}" placeholder="Contact number"></div>
+<div class="field"><label for="service">SELECT SERVICE *</label><select id="service" required><option value="">Choose a service</option><option>Head & Shoulder — ₹799</option><option>Leg Relaxation — ₹899</option><option>Full Body Massage — ₹1,999</option></select></div>
+<div class="field"><label for="date">PREFERRED DATE *</label><input id="date" type="date" required></div>
+<div class="field"><label for="time">PREFERRED TIME *</label><select id="time" required><option value="">Choose a time</option><option>9 AM – 12 PM</option><option>12 PM – 3 PM</option><option>3 PM – 6 PM</option><option>6 PM – 8 PM</option></select></div>
+<div class="field"><label for="area">AREA IN SALEM *</label><input id="area" required placeholder="Area / locality"></div>
+<div class="field full"><label for="address">FULL ADDRESS *</label><textarea id="address" required placeholder="Enter your complete visit address"></textarea></div>
+<div class="field full"><label for="notes">ADDITIONAL NOTES (OPTIONAL)</label><textarea id="notes" placeholder="Any access instructions or preferences"></textarea></div>
+<div class="form-foot">Your details should be used only to arrange and confirm this appointment. Please do not submit sensitive medical information here.</div>
+<button class="btn primary" type="submit">SUBMIT BOOKING REQUEST</button><div class="toast" id="toast" role="status"></div>
+</form></div></section>
+<section id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">Need to know</div><h2>Frequently asked questions</h2></div><div class="faq">
+<details><summary>Who can book the service?</summary><p>This service is designed for adult women aged 18 and above in the Salem service area.</p></details>
+<details><summary>Who will visit my home?</summary><p>A male professional therapist will attend only after the appointment is confirmed. Therapist verification and visit details should be provided in advance.</p></details>
+<details><summary>Is the booking confirmed immediately?</summary><p>No. A request is not a confirmed appointment. The team must contact you and confirm availability before the visit.</p></details>
+<details><summary>Are these services medical treatment?</summary><p>No. These are wellness and relaxation services, not diagnosis, physiotherapy or medical treatment.</p></details>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b>SALEM HOME SPA</b><br><small>Professional home-visit wellness for women</small></div><small>Serving Salem District · By appointment only<br>© <span id="year"></span> SALEM HOME SPA</small></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const dateInput=document.getElementById('date');const now=new Date();dateInput.min=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();const data={name:document.getElementById('name').value.trim(),phone:document.getElementById('phone').value.trim(),service:document.getElementById('service').value,date:document.getElementById('date').value,time:document.getElementById('time').value,area:document.getElementById('area').value.trim(),address:document.getElementById('address').value.trim(),notes:document.getElementById('notes').value.trim()};const message=`SALEM HOME SPA — NEW BOOKING REQUEST%0A%0ACustomer: ${data.name}%0APhone: ${data.phone}%0AService: ${data.service}%0ADate: ${data.date}%0ATime: ${data.time}%0AArea: ${data.area}%0AAddress: ${data.address}%0ANotes: ${data.notes || 'None'}%0A%0APlease confirm availability.`;const url='https://wa.me/919095531645?text='+encodeURIComponent(message.replaceAll('%0A','\\n'));window.location.href=url;});
+</script>
+</body></html>
